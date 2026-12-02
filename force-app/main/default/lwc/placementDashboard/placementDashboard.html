@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Student Placement Tracker — Active Drives" icon-name="standard:opportunity">
+        <div class="slds-p-around_medium">
+            <template if:true={companies.data}>
+                <template for:each={companies.data} for:item="company">
+                    <div key={company.Id} class="slds-box slds-box_x-small slds-m-bottom_small">
+                        <p class="slds-text-heading_small">{company.Name}</p>
+                        <p>Role: {company.Job_Role__c} | Min CGPA: {company.Min_CGPA__c} | CTC: {company.Package_LPA__c} LPA</p>
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

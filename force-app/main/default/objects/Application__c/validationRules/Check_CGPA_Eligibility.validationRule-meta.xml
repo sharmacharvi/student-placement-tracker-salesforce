@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Blocks application submission when student CGPA is below the company minimum cutoff.</description>
+    <errorConditionFormula>Student__r.CGPA__c &lt; Company__r.Min_CGPA__c</errorConditionFormula>
+    <errorDisplayField>Student__c</errorDisplayField>
+    <errorMessage>Student CGPA does not meet the minimum CGPA requirement for this company.</errorMessage>
+</ValidationRule>
